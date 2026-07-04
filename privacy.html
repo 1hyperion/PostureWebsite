@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
+<title>Privacy Policy — PostureCue</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#050506;--surf:#0e0f12;--surf2:#161820;--line:#1e2028;
+  --fg:#eef0f4;--fg2:#cdd1d9;--fg3:#8890a0;
+  --green:#30e07a;--teal:#28d0c4;--blue:#4090f8;
+  --grad:linear-gradient(160deg,#30e07a,#28d0c4 50%,#4090f8);
+}
+html{scroll-behavior:smooth}
+html,body{margin:0;padding:0;min-height:100%;background:#050506}
+.page{background:#050506;background:var(--bg);color:var(--fg);min-height:100vh;font-family:'Inter',system-ui,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;font-weight:600;letter-spacing:-0.025em}
+a{color:inherit;text-decoration:none}
+
+nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:18px max(24px,5vw);background:rgba(5,5,6,.7);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:17px}
+.logo svg{width:20px;height:20px}
+.nav-r{display:flex;align-items:center;gap:26px}
+.nav-r a{font-size:13.5px;color:var(--fg2);transition:color .2s}
+.nav-r a:hover{color:var(--fg)}
+
+.legal-top{max-width:860px;margin:0 auto;padding:clamp(48px,7vh,90px) max(24px,5vw) clamp(32px,4vh,56px)}
+.back{display:inline-flex;align-items:center;gap:6px;color:var(--fg3);font-size:13.5px;margin-bottom:28px;transition:color .2s}
+.back:hover{color:var(--fg2)}
+.legal-top h1{font-size:clamp(28px,4vw,44px);letter-spacing:-0.03em}
+.updated{color:var(--fg3);font-size:13px;margin-top:14px}
+
+.legal-body{max-width:860px;margin:0 auto;padding:0 max(24px,5vw) clamp(60px,10vh,120px)}
+
+.clause{display:grid;grid-template-columns:56px 1fr;gap:20px;padding:26px 0;border-top:1px solid var(--line)}
+.clause:last-child{border-bottom:1px solid var(--line)}
+.clause-num{font-family:'Space Grotesk',sans-serif;color:var(--teal);font-size:14px;font-weight:600;padding-top:1px}
+.clause-body h3{font-size:14px;text-transform:uppercase;letter-spacing:.02em;margin-bottom:10px;color:var(--fg)}
+.clause-body p{color:var(--fg);font-size:14px;line-height:1.6;margin:0 0 12px}
+.clause-body p:last-child{margin-bottom:0}
+.clause-body strong{color:var(--fg);font-weight:600}
+
+footer{padding:clamp(36px,5vh,56px) max(24px,5vw);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;color:var(--fg3);font-size:13px;border-top:1px solid var(--line)}
+footer .fl{display:flex;gap:24px}
+footer a:hover{color:var(--fg2)}
+
+@media(max-width:640px){
+  .clause{grid-template-columns:1fr;gap:6px}
+  .nav-r a:not(:last-child){display:none}
+}
+
+</style>
+</head>
+<body>
+<div class="page">
+
+<nav>
+  <a class="logo" href="index.html">
+    <svg viewBox="0 0 100 100" fill="none"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#30e07a"/><stop offset="55%" stop-color="#28d0c4"/><stop offset="100%" stop-color="#4090f8"/></linearGradient></defs><path d="M60 12C68 26,50 42,44 58C38 74,50 84,50 90" stroke="url(#g)" stroke-width="13" stroke-linecap="round" fill="none"/></svg>
+    PostureCue
+  </a>
+  <div class="nav-r">
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+  </div>
+</nav>
+
+<div class="legal-top">
+  <a class="back" href="index.html">&larr; Back to PostureCue</a>
+  <h1>Privacy Policy</h1>
+  <div class="updated">Last updated: July 4, 2026</div>
+</div>
+
+<div class="legal-body">
+<article class="clause">
+  <div class="clause-num">1</div>
+  <div class="clause-body">
+    <h3>INTRODUCTION AND SCOPE</h3>
+    <p>This Privacy Policy (the "Policy") describes the manner in which the PostureCue mobile application, including its widget extension (collectively, the "App," "we," "us," or "our"), processes information in connection with your download, installation, and use of the App. This Policy applies solely to the App and does not apply to the practices of Apple Inc. ("Apple"), the operator of the App Store and of the iOS operating system, or of any other third party. The App has been deliberately architected on a principle of data minimization: all processing occurs locally on your device, and the Developer operates no server infrastructure for the App. BY DOWNLOADING, INSTALLING, OR USING THE APP, YOU ACKNOWLEDGE THAT YOU HAVE READ AND UNDERSTOOD THIS POLICY.</p>
+  </div>
+</article>
+<article class="clause">
+  <div class="clause-num">2</div>
+  <div class="clause-body">
+    <h3>DATA CONTROLLER</h3>
+    <p>For the purposes of the EU General Data Protection Regulation (Regulation (EU) 2016/679, the "GDPR"), the UK GDPR, and analogous legislation, and solely to the extent such legislation is applicable to on-device processing of the kind described herein, the controller is the developer and publisher of the App, contactable at slime.match3@gmail.com (the "Developer"). Because the Developer does not receive, access, or hold any of your personal data, its practical role as controller is limited to determining the means of the on-device processing embodied in the App's design.</p>
+  </div>
+</article>
+<article class="clause">
+  <div class="clause-num">3</div>
+  <div class="clause-body">
+    <h3>CATEGORIES OF DATA PROCESSED</h3>
+    <p>The App processes the following categories of data, in each case exclusively on your device:</p>
+    <p>(a) <strong>Motion and Orientation Data.</strong> Subject to your express authorization granted through the iOS "Motion & Fitness" permission, the App receives a real-time stream of head-orientation signals — attitude quaternions, gravity vectors, rotation rates, and user-acceleration vectors — from compatible connected headphones via Apple's CoreMotion framework, at a frequency of approximately twenty-five (25) samples per second. These raw signals are processed transiently in volatile device memory for the sole purpose of computing a head-tilt angle and posture classification, and are immediately discarded thereafter. Raw motion signals are never written to persistent storage.</p>
+    <p>(b) <strong>Derived Posture Records.</strong> The App derives and stores, in a local database within the App's sandboxed container: (i) one aggregated posture sample per thirty-second interval of tracking, consisting of a timestamp, an average tilt angle, and a posture classification (Good / OK / Bad); and (ii) daily dwell-time totals per posture classification. A minimal snapshot (current classification, current angle, daily totals, and a timestamp) is additionally written to an application-group container shared exclusively between the App and its own widget extension on the same device, solely to enable the home-screen widget display.</p>
+    <p>(c) <strong>Preferences and Settings.</strong> Your configuration choices — sensitivity thresholds, alert preferences (notifications, chime, haptics) — are stored locally in the App's preference store.</p>
+    <p>(d) <strong>Permission States.</strong> The operating system informs the App whether you have granted or denied the Motion & Fitness and Notifications permissions; the App does not record this information beyond the operating system's own facilities.</p>
+  </div>
+</article>
+<article class="clause">
+  <div class="clause-num">4</div>
+  <div class="clause-body">
+    <h3>DATA NOT PROCESSED</h3>
+    <p>For the avoidance of doubt, the App does NOT collect, process, store, or have access to: your name, email address, phone number, or other contact details; account credentials (the App has no accounts); precise or coarse geolocation; contacts, photos, files, or browsing history; advertising identifiers (IDFA) or any other persistent device identifier; audio from any microphone (the App generates audio cues but records nothing); health records under Apple HealthKit (the App does not integrate with HealthKit); or biometric identifiers. The App contains no third-party advertising, analytics, crash-reporting, attribution, or tracking software development kit of any kind.</p>
+  </div>
+</article>
+<article class="clause">
+  <div class="clause-num">5</div>
+  <div class="clause-body">
+    <h3>NO TRANSMISSION; NO SALE; NO SHARING</h3>
+    <p>THE APP OPERATES ENTIRELY ON-DEVICE AND MAKES NO NETWORK CONNECTIONS FOR THE PROCESSING DESCRIBED IN THIS POLICY. The Developer does not, and technically cannot, collect, receive, transmit, disclose, sell, rent, license, or otherwise share your personal data, because no such data ever leaves your device by any action of the App. Accordingly, the Developer has not "sold" or "shared" personal information within the meaning of the California Consumer Privacy Act of 2018, as amended by the California Privacy Rights Act of 2020 (collectively, the "CCPA"), in the preceding twelve (12) months, and does not do so.</p>
+  </div>
+</article>
+<article class="clause">
+  <div class="clause-num">6</div>
+  <div class="clause-body">
+    <h3>PURPOSES AND LEGAL BASES OF PROCESSING</h3>
+    <p>To the extent the GDPR or UK GDPR applies, the on-device processing embodied in the App is performed for the following purposes and on the following legal bases: (a) computation of live posture estimates and delivery of alerts — performance of a contract to which you are party (Art. 6(1)(b) GDPR), namely provision of the functionality you request; (b) processing of motion data, insofar as such data may constitute health-adjacent or special-category data — your explicit consent (Art. 6(1)(a) and Art. 9(2)(a) GDPR), manifested through the iOS Motion & Fitness authorization, which you may withdraw at any time as described in Section 10; and (c) storage of preferences and historical records — performance of a contract (Art. 6(1)(b) GDPR) and the Developer's legitimate interest (Art. 6(1)(f) GDPR) in enabling the App's statistics and graphing features on your device.</p>
+  </div>
+</article>
+<article class="clause">
+  <div class="clause-num">7</div>
+  <div class="clause-body">
+    <h3>AUTOMATED DECISION-MAKING; PROFILING</h3>
+    <p>The App classifies posture angles against numeric thresholds that you control. Such classification occurs wholly on your device, produces no legal effect concerning you, and does not similarly significantly affect you within the meaning of Art. 22 GDPR. The Developer conducts no profiling of any kind.</p>
+  </div>
+</article>
+<article class="clause">
+  <div class="clause-num">8</div>
+  <div class="clause-body">
+    <h3>RETENTION</h3>
+    <p>Derived posture records and preferences remain on your device until the earlier of: (a) your deletion of the App's data through the mechanisms described in Section 10; or (b) your uninstallation of the App, whereupon iOS permanently removes the App's sandboxed container and application-group data, subject only to Section 9 (Backups). Transient motion signals are retained only in volatile memory for the fraction of a second necessary to process them.</p>
+  </div>
+</article>
+<article class="clause">
+  <div class="clause-num">9</div>
+  <div class="clause-body">
+    <h3>BACKUPS</h3>
+    <p>Data stored by the App may be included in device backups (iCloud Backup or encrypted local backups) administered by Apple pursuant to your device settings. Such backups are created, stored, encrypted, and governed exclusively by Apple under Apple's terms and privacy policy, and are outside the Developer's control. You may exclude the App from iCloud Backup via iOS Settings, and you may delete existing backups through your Apple account settings.</p>
+  </div>
+</article>
+<article class="clause">
+  <div class="clause-num">10</div>
+  <div class="clause-body">
+    <h3>YOUR RIGHTS AND CONTROLS</h3>
+    <p>You may exercise complete control over the App's data at any time, as follows: (a) <strong>withdraw motion consent</strong> — iOS Settings → Privacy & Security → Motion & Fitness → PostureCue: the App immediately ceases to receive motion data; (b) <strong>disable notifications</strong> — iOS Settings → Notifications → PostureCue; (c) <strong>disable sounds and haptics</strong> — within the App's own Settings screen; (d) <strong>erase all data</strong> — uninstall the App, which permanently deletes its containers. To the extent the GDPR, UK GDPR, CCPA, or analogous legislation confers upon you rights of access, rectification, erasure, restriction, objection, or portability: because the Developer neither collects nor holds any of your personal data, all such data resides solely in your possession, and the technical controls identified in this Section constitute the complete and operative means of exercising those rights. The Developer will nonetheless respond to verifiable rights requests as required by applicable law, though in the ordinary course it will hold no data responsive thereto. You will not be discriminated against in any way for exercising any privacy right.</p>
+  </div>
+</article>
+<article class="clause">
+  <div class="clause-num">11</div>
+  <div class="clause-body">
+    <h3>CALIFORNIA RESIDENTS</h3>
+    <p>In addition to Sections 5 and 10: the categories of personal information described in Section 3 correspond to the CCPA categories of "sensor data" and "inferences," are processed solely on your device for the purposes stated in Section 6, and are disclosed to no one. The Developer does not use or disclose sensitive personal information for purposes other than those permitted by CCPA § 1798.121(a), and does not knowingly process the personal information of consumers under sixteen (16) years of age.</p>
+  </div>
+</article>
+<article class="clause">
+  <div class="clause-num">12</div>
+  <div class="clause-body">
+    <h3>DO NOT TRACK; GLOBAL PRIVACY CONTROL</h3>
+    <p>The App makes no network connections, sets no cookies, and performs no cross-site or cross-app tracking; accordingly, browser-level "Do Not Track" and "Global Privacy Control" signals have no application to the App, whose behavior already exceeds the protections such signals request.</p>
+  </div>
+</article>
+<article class="clause">
+  <div class="clause-num">13</div>
+  <div class="clause-body">
+    <h3>INTERNATIONAL DATA TRANSFERS</h3>
+    <p>No cross-border transfer of personal data is effected by the App, because no personal data leaves your device by any action of the App. Any movement of device backups across borders is effected by Apple under Apple's own safeguards and legal mechanisms.</p>
+  </div>
+</article>
+<article class="clause">
+  <div class="clause-num">14</div>
+  <div class="clause-body">
+    <h3>CHILDREN'S PRIVACY</h3>
+    <p>The App is not directed to children under thirteen (13) years of age (or the applicable higher minimum age of digital consent), and the Developer does not knowingly process personal data of such children. Because all processing occurs on-device, no data concerning any user, including any child, is received by the Developer. A parent or guardian who believes a child has used the App may delete all associated data by uninstalling the App from the child's device.</p>
+  </div>
+</article>
+<article class="clause">
+  <div class="clause-num">15</div>
+  <div class="clause-body">
+    <h3>SECURITY</h3>
+    <p>Data stored by the App resides within the App's sandboxed container and application-group container, isolated by iOS from other applications and protected by Apple's Data Protection mechanisms, including hardware-backed encryption at rest when the device is locked and secured by a passcode, Face ID, or Touch ID. While these represent industry-leading platform protections, no method of electronic storage is absolutely secure, and the Developer cannot guarantee the security of data residing on hardware within your exclusive control. You are responsible for securing your device with a passcode and for controlling physical access thereto.</p>
+  </div>
+</article>
+<article class="clause">
+  <div class="clause-num">16</div>
+  <div class="clause-body">
+    <h3>CHANGES TO THIS POLICY</h3>
+    <p>The Developer may revise this Policy from time to time to reflect changes in the App's functionality or in applicable law. Material revisions will be indicated by an updated "Last updated" legend above and communicated through an updated version of the App and, where required by applicable law, presented for your renewed acknowledgment or consent. Revisions are effective upon publication; your continued use of the App after the effective date constitutes acceptance of the revised Policy. If a future version of the App were ever to introduce any off-device processing, this Policy would be amended accordingly, and any legally required consent would be obtained, before such processing commenced.</p>
+  </div>
+</article>
+<article class="clause">
+  <div class="clause-num">17</div>
+  <div class="clause-body">
+    <h3>CONTACT; COMPLAINTS</h3>
+    <p>Questions, concerns, or requests regarding this Policy or the App's privacy practices may be directed to the Developer at slime.match3@gmail.com. If you are located in the European Economic Area, the United Kingdom, or Switzerland, you have the right to lodge a complaint with your competent supervisory authority; if you are located elsewhere, you may have analogous rights before your local data-protection or consumer-protection authority. The Developer would, however, appreciate the opportunity to address your concern directly in the first instance.</p>
+  </div>
+</article>
+</div>
+
+<footer>
+  <div>&copy; 2026 PostureCue. All rights reserved.</div>
+  <div class="fl">
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms &amp; Conditions</a>
+    <a href="mailto:slime.match3@gmail.com">Contact</a>
+  </div>
+</footer>
+
+</div>
+</body>
+</html>
